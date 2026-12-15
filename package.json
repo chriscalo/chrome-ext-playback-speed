@@ -13,12 +13,8 @@
     "jsonpath-plus": "^10.2.0",
     "rollup-plugin-chrome-extension": {
       "lodash": "^4.18.0",
-      "glob": {
-        "minimatch": {
-          ".": "^5.1.8",
-          "brace-expansion": "^2.1.2"
-        }
-      }
+      "glob": "^14.0.6",
+      "css-what": "^8.1.0"
     }
   },
   "engines": {
